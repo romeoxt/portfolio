@@ -8,7 +8,7 @@ const DeferredMount = ({
   rootMargin = "200px",
   minHeight = 0,
   className = "",
-  /** If set, wait for idle (or this timeout) instead of intersecting — use for hero 3D */
+  /** If set, wait for idle (or this timeout) instead of intersecting - use for hero 3D */
   idleMs,
 }) => {
   const ref = useRef(null);

@@ -16,7 +16,7 @@ const StarsCanvas = lazy(() => import("./components/canvas/Stars"));
 
 const App = () => {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
       <LazyMotion features={domAnimation} strict>
         <div className="relative z-0 bg-primary">
           <div className="bg-hero-pattern bg-cover bg-no-repeat bg-center">

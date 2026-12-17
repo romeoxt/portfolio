@@ -21,6 +21,7 @@ import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import threejs from "./tech/threejs.png";
 import vue from "./tech/vue.webp";
+import golang from "./tech/golang.webp";
 import celltower from "./celltower.webp";
 import photographer from "./photographer.webp";
 import signalboosters from "./signalboosters.webp";
@@ -43,6 +44,9 @@ import satpon from "./satpon.webp";
 import versaCreativeSite from "./versa-creative.webp";
 import geospace from "./geospace.webp";
 import tagHouston from "./tag-houston.webp";
+import stress from "./stress.webp";
+import sprayOn from "./spray-on.webp";
+import toolsBriefed from "./tools-briefed.webp";
 
 export {
   logo,
@@ -83,7 +87,11 @@ export {
   versaCreativeSite,
   geospace,
   tagHouston,
+  stress,
+  sprayOn,
+  toolsBriefed,
   vue,
+  golang,
   celltower,
   photographer,
   signalboosters

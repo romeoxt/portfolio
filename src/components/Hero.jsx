@@ -53,6 +53,24 @@ const Hero = () => {
               View work
               <span aria-hidden="true">→</span>
             </a>
+            <div className="inline-flex items-stretch rounded-lg border border-secondary/40 overflow-hidden">
+              <a
+                href={`${import.meta.env.BASE_URL}Fitzherbert_Legall_Resume.pdf`}
+                download="Fitzherbert_Legall_Resume.pdf"
+                className="inline-flex items-center gap-2 px-6 py-3 text-[15px] font-medium text-white hover:bg-white/5 hover:text-accent transition-colors"
+              >
+                Download resume
+                <span aria-hidden="true" className="text-[13px]">↓</span>
+              </a>
+              <a
+                href={`${import.meta.env.BASE_URL}Fitzherbert_Legall_Resume.docx`}
+                download="Fitzherbert_Legall_Resume.docx"
+                className="inline-flex items-center border-l border-secondary/40 px-3 py-3 text-[12px] font-semibold uppercase tracking-wide text-secondary hover:bg-white/5 hover:text-accent transition-colors"
+                title="Download DOCX"
+              >
+                DOCX
+              </a>
+            </div>
             <a
               href="#contact"
               className="inline-flex items-center gap-2 rounded-lg border border-secondary/40 px-6 py-3 text-[15px] font-medium text-white hover:border-accent hover:text-accent transition-colors"

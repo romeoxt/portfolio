@@ -12,6 +12,7 @@ import {
     tailwind,
     typescript,
     vue,
+    golang,
     nodejs,
     mongodb,
     git,
@@ -22,7 +23,6 @@ import {
     silk,
     shopify,
     pixelpier,
-    learngpt,
     pitch,
     ztcorporate,
     jobit,
@@ -34,7 +34,10 @@ import {
     satpon,
     versaCreativeSite,
     geospace,
-    tagHouston
+    tagHouston,
+    stress,
+    sprayOn,
+    toolsBriefed
   } from "../assets";
   
   import celltower from "../assets/celltower.webp";
@@ -131,6 +134,10 @@ import {
       name: "vue",
       icon: vue,
     },
+    {
+      name: "Go",
+      icon: golang,
+    },
   ];
   
   const experiences = [
@@ -141,10 +148,12 @@ import {
       iconBg: "#383E56",
       date: "Oct 2025 - Present",
       points: [
-        "Manage and build client sites on WordPress ecosystems using Webflow, Divi, and Elementor.",
-        "Ship responsive landing pages and campaign microsites with performance-first setups, including lazy loading and optimized media; typical Lighthouse perf scores land at 90+.",
-        "Maintain and extend theme configurations, custom CSS/JS, and plugin stacks to keep multi-brand experiences consistent, accessible, and easy to update",
-        "Coordinate content updates and QA with design and marketing stakeholders to deliver pixel-accurate releases on schedule; routinely turn around 5–8 pages per sprint."
+        "Own end-to-end delivery of multi-brand client sites: architecture decisions, theme/plugin configuration, custom JavaScript modules, and reusable component patterns across WordPress, Webflow, Divi, and Elementor.",
+        "Build and maintain frontend integrations (forms, CRM/marketing hooks, analytics, and third-party APIs) so campaign pages ship with reliable data capture and tracking.",
+        "Establish performance budgets with lazy loading, optimized media pipelines, and CSS/JS refinements; typical Lighthouse performance scores land at 90+.",
+        "Harden client WordPress/Webflow stacks against common web attacks through plugin/theme patching, least-privilege admin access, secure forms, and security-header baselines as CMS exploits and credential stuffing continue to rise.",
+        "Built an internal SaaS expense tracker to audit subscriptions and usage, then removed unused tools after cost analysis, cutting annual software spend by ~20%.",
+        "Partner with design and marketing on QA and release cadence, routinely shipping 5–8 production pages per sprint while keeping experiences accessible and easy to update.",
       ],
     },
     {
@@ -152,13 +161,13 @@ import {
       company_name: "Silk Worldwide LLC",
       icon: silk,
       iconBg: "#383E56",
-      date: "Sept 2023 - Oct 2025",
+      date: "Sep 2023 - Oct 2025",
       points: [
-        "Led development of global e-commerce platform, achieving 25% increase in sales through optimized user experience and performance improvements.",
-        "Implemented responsive design and navigation enhancements, resulting in 40,000 additional monthly mobile users and 15% lower bounce rate.",
-        "Developed and integrated Mapbox GL JS tool for real-time cell tower location visualization, enhancing network coverage analysis capabilities.",
-        "Executed comprehensive SEO optimization strategy, achieving top 5 Google rankings for key pages and driving 10,000+ monthly organic visitors.",
-        "Created engaging web pages and blogs for product launches, attracting 25,000+ new visitors during release periods."
+        "Led development on the global e-commerce storefront, contributing to a ~25% sales increase over 12 months through UX, performance, and conversion improvements.",
+        "Shipped responsive navigation and mobile-first refinements that added ~40,000 monthly mobile users and cut bounce rate by ~15%.",
+        "Developed a Mapbox-powered location API integration to visualize nearby cell tower data from user geolocation on high-intent product pages.",
+        "Drove SEO technical improvements that moved 5 key pages into Google’s top 5 and brought in ~10,000 organic visitors per month; supported launches that drew ~25,000 additional visitors in key periods.",
+        "Hardened storefront auth/session handling and input validation to reduce account-takeover and injection risk on high-traffic paths.",
       ],
     },
     {
@@ -166,13 +175,13 @@ import {
       company_name: "Pixel Pier",
       icon: pixelpier,
       iconBg: "#383E56",
-      date: "September 2020 - Feb 2023",
+      date: "Sep 2020 - Feb 2023",
       points: [
-        "Spearheaded UI/UX development initiatives across IoT, Fintech, and E-commerce projects, delivering innovative solutions for diverse client needs.",
-        "Engineered an Angular-based inventory management system for automotive clients, streamlining parts tracking and reducing inventory loss.",
-        "Developed Vue.js employee feedback system, reducing report generation time by 40% and improving engagement metrics by 15%.",
-        "Built financial analysis platform using Python, JavaScript, and D3.js, enabling dynamic data visualization and real-time analysis.",
-        "Implemented real-time order processing system using AWS Lambda and API Gateway, achieving 30% faster processing and 70% fewer sync errors."
+        "Led UI/UX and application development across IoT, fintech, and e-commerce clients.",
+        "Built an Angular inventory management system with reusable components, validation, and RxJS/HTTP API integrations, helping the client bring tracking in-house and improve reporting efficiency by ~30%.",
+        "Delivered a Vue.js employee performance/feedback platform that cut report generation time by ~40% and raised engagement by ~15%.",
+        "Created a fintech analysis app with Python, JavaScript, and D3.js for interactive financial visualization.",
+        "Engineered real-time order processing with AWS Lambda and API Gateway, improving processing speed by ~30% and reducing inventory sync errors by ~70%.",
       ],
     },
     // {
@@ -232,25 +241,25 @@ import {
   
   const projects = [
     {
-      name: "GPTLearn",
+      name: "Spray-On (International Cellulose)",
       description:
-        "Built an interactive prompt-engineering trainer with live exercises and feedback so learners practice faster, cutting the guesswork out of ChatGPT workflows.",
+        "Shipped a product-led Divi site for spray-on thermal and acoustical insulation so specs, project highlights, and contact paths stay clear for architects and contractors.",
       tags: [
         {
-          name: "react",
+          name: "wordpress",
           color: "blue-text-gradient",
         },
         {
-          name: "typescript",
+          name: "divi",
           color: "green-text-gradient",
         },
         {
-          name: "chatgpt",
+          name: "b2b",
           color: "pink-text-gradient",
         },
       ],
-      image: learngpt,
-      source_code_link: "https://github.com/romeoxt/chatgpt-learn",
+      image: sprayOn,
+      source_code_link: "https://www.spray-on.com/",
     },
     {
       name: "Cellular Path",
@@ -413,6 +422,30 @@ import {
       image: tagHouston,
       source_code_link: "https://taghouston.org/",
     },
+    {
+      name: "Stress Engineering Services",
+      description:
+        "Rebuilt the corporate site on WordPress/Divi so practice disciplines, proof stories, and careers read clearly for high-stakes engineering buyers scanning for certainty.",
+      tags: [
+        { name: "wordpress", color: "blue-text-gradient" },
+        { name: "divi", color: "green-text-gradient" },
+        { name: "b2b", color: "pink-text-gradient" },
+      ],
+      image: stress,
+      source_code_link: "https://www.stress.com/",
+    },
+    {
+      name: "tools.briefed.dev",
+      description:
+        "Built a Next.js monorepo of 50+ developer, SEO, and network utilities with shared TypeScript packages, client-side processing where possible, and clear privacy boundaries for public lookups.",
+      tags: [
+        { name: "next.js", color: "blue-text-gradient" },
+        { name: "typescript", color: "green-text-gradient" },
+        { name: "monorepo", color: "pink-text-gradient" },
+      ],
+      image: toolsBriefed,
+      source_code_link: "https://tools.briefed.dev/",
+    },
   ];
   
   const skills = [
@@ -422,6 +455,7 @@ import {
         { name: "JavaScript", proficiency: 90 },
         { name: "Python", proficiency: 85 },
         { name: "TypeScript", proficiency: 80 },
+        { name: "Go", proficiency: 45 },
         { name: "Java", proficiency: 75 }
       ]
     },
